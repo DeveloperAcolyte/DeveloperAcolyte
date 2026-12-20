@@ -29,4 +29,4 @@ My work lives in private repositories, which is why this page looks quieter than
 
 ## Say hello
 
-The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/ana-e-thompson).
+The best way to reach me is through [email](mailto:ana.thompson.dev+githubreadme@gmail.com).
