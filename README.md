@@ -5,6 +5,7 @@ I'm a full-stack software engineer who loves finding the pebbles in a workflow (
 ## What I've built
 
 - **A pre-commit audit for AI-written code.** To hold AI-assisted changes to the same bar as a careful human review, I built a Claude skill that checks each one against the codebase's existing patterns and real data, and every finding has to point to the file, the line, and the evidence behind it. *Case study coming soon.*
+- **A job-search inbox assistant** that checks my mail a few times a day with read-only access and keeps my application tracker current on its own
 - **A weekly report that writes itself.** I wanted Fridays to go toward building rather than summarizing, so I became the first on my team to connect Claude to Slack through MCP. It pulls the week's conversations and commit history into a finished PDF, cutting about six manual steps down to two, and I shared the workflow with my team afterward.
 - **Admin tooling for duplicate listings.** Real estate data arrives from many MLS feeds, and the same listing often shows up more than once. I built the admin side of a dedupe system and paired on its database and override design, which meant weighing whether to merge duplicates or flag a primary and how to preserve the original MLS data so every override stays reversible.
 - **Steadier pages for luxury buyers.** On our heaviest public pages, I brought Cumulative Layout Shift down to between 0 and 0.01 (verified with Lighthouse), so listings and other elements stay put while they load.
@@ -13,7 +14,6 @@ I'm a full-stack software engineer who loves finding the pebbles in a workflow (
 
 Each of these began as a pebble of my own, and each one gets its principles written down (privacy, fairness, accessibility) before any code exists:
 
-- **A job-search inbox assistant** that checks my mail a few times a day with read-only access and keeps my application tracker current on its own
 - **A privacy-first learning platform** with sourced, evidence-labeled content and a companion app for community contributions, designed so the public side holds zero personal data
 - **A browser-based simulation game** with mechanics drawn from published research and an economy where paying buys comfort and cosmetics only
 - **A cozy 3D life sim** in Godot, where I'm teaching myself a game engine one system at a time
